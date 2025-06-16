@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+.App {
+  text-align: center;
+  background: linear-gradient(45deg, #ff0080, #7928ca, #ff0080, #7928ca);
+  background-size: 400% 400%;
+  animation: crazyBackground 15s ease infinite;
+  font-family: 'Press Start 2P', cursive;
+  color: #fff;
+  overflow: hidden;
+  padding: 2rem;
+  user-select: none;
+}
+
+.App-logo {
+  height: 50vmin;
+  pointer-events: none;
+  filter: drop-shadow(0 0 10px #00ffe7);
+  animation: spinAndPulse 5s linear infinite, hueShift 10s linear infinite;
+  border-radius: 50%;
+  border: 8px dashed #ff61da;
+  box-shadow: 0 0 20px #ff61da, inset 0 0 15px #00ffe7;
+  transform-origin: center;
+}
+
+.App-header {
+  background: rgba(0, 0, 0, 0.6);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(12px + 3vmin);
+  text-shadow: 0 0 5px #00ffe7, 0 0 10px #ff61da;
+  border-radius: 2rem;
+  box-shadow: 0 0 40px #ff0080;
+  padding: 3rem;
+  max-width: 900px;
+  margin: auto;
+  backdrop-filter: blur(8px);
+}
+
+.App-link {
+  color: #00ffe7;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 1.5rem;
+  text-shadow: 0 0 8px #ff61da;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.App-link:hover, .App-link:focus {
+  color: #ff0080;
+  transform: scale(1.2) rotate(-10deg);
+  text-shadow: 0 0 20px #ff0080, 0 0 30px #ff61da;
+}
+
+@keyframes crazyBackground {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+@keyframes spinAndPulse {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.1);
+  }
+}
+
+@keyframes hueShift {
+  0% {
+    filter: hue-rotate(0deg);
+  }
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}

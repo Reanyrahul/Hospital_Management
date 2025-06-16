@@ -1,0 +1,172 @@
+.container {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #e6f7ff, #f0f8ff);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 123, 255, 0.15);
+}
+
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #007b8a;
+  margin-bottom: 30px;
+}
+
+.admin-button,
+.user-button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.user-button {
+  background-color: #28a745;
+}
+
+.admin-button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.user-button:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+.search-input {
+  width: 100%;
+  max-width: 400px;
+  display: block;
+  margin: 0 auto 25px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: 2px solid #00acc1;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+  border-color: #007b8a;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.2);
+}
+
+.hospital-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.hospital-card {
+  background-color: #ffffff;
+  border: 1px solid #cce5ff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  text-align: center;
+}
+
+.hospital-card h2 {
+  font-size: 1.4rem;
+  color: #007b8a;
+  margin-bottom: 10px;
+}
+
+.hospital-card p {
+  font-size: 1rem;
+  color: #333;
+  margin: 6px 0;
+}
+
+.book-button {
+  margin-top: 12px;
+  padding: 10px 20px;
+  background-color: #0066ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.book-button:hover {
+  background-color: #004bb5;
+  transform: scale(1.05);
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  max-width: 400px;
+  width: 90%;
+}
+
+.modal-content h3 {
+  color: #007b8a;
+  margin-bottom: 10px;
+}
+
+.modal-content p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+.book-button.icu {
+  background-color: #dc3545;
+}
+
+.book-button.normal {
+  background-color: #28a745;
+}
+
+.book-button.icu:hover {
+  background-color: #b52a37;
+}
+
+.book-button.normal:hover {
+  background-color: #1e7e34;
+}
+
+.cancel-button {
+  margin-top: 15px;
+  background-color: #cccccc;
+  color: #000;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel-button:hover {
+  background-color: #b3b3b3;
+}
